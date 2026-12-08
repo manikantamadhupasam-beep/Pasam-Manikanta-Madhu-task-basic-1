@@ -1,0 +1,76 @@
+text,sentiment
+The flight was excellent and the crew was friendly.,positive
+I love this restaurant and its fresh food.,positive
+"The product works perfectly, very happy with my order.",positive
+Wonderful service and a pleasant experience.,positive
+My meal was delicious and served quickly.,positive
+The delivery arrived early and everything looked great.,positive
+Thank you for the helpful and polite support.,positive
+This hotel is comfortable and clean.,positive
+Amazing value for the money.,positive
+The staff were kind and attentive.,positive
+I enjoyed every bite of the dinner.,positive
+The app is easy to use and reliable.,positive
+Fantastic trip with a smooth landing.,positive
+The headphones sound fantastic.,positive
+Great job solving my issue so quickly.,positive
+I would gladly recommend this cafe.,positive
+The new update is impressive.,positive
+Very satisfied with the quality.,positive
+The package was neatly packed and arrived safely.,positive
+"What a lovely experience, I will return.",positive
+The customer service was excellent.,positive
+Really pleased with the fast response.,positive
+The seats were comfortable and the trip was enjoyable.,positive
+Fresh ingredients and wonderful flavors.,positive
+The flight was cancelled and nobody helped me.,negative
+"I hate this product, it broke yesterday.",negative
+The restaurant served cold food and rude service.,negative
+Terrible experience with the delivery.,negative
+My order was missing items and arrived late.,negative
+The support team ignored my complaint.,negative
+The app crashes every time I open it.,negative
+The room was dirty and uncomfortable.,negative
+Awful quality and a waste of money.,negative
+The staff were rude and unhelpful.,negative
+I am disappointed with the meal.,negative
+The headphones stopped working after a day.,negative
+My flight was delayed for hours.,negative
+The checkout process is frustrating.,negative
+I would never recommend this cafe.,negative
+The update made the app worse.,negative
+Very unhappy with the poor quality.,negative
+The package arrived damaged.,negative
+I regret buying this item.,negative
+The food tasted horrible.,negative
+Customer service was slow and useless.,negative
+Not happy with this experience.,negative
+The seats were uncomfortable and the trip was stressful.,negative
+The meal was overpriced and bland.,negative
+The flight departs at nine tomorrow.,neutral
+The restaurant has twelve tables.,neutral
+The product is available in three colors.,neutral
+My order number is 12345.,neutral
+The delivery is scheduled for Tuesday.,neutral
+The support desk opens at ten.,neutral
+The app version is 2.0.,neutral
+The hotel is located near the station.,neutral
+The price is listed on the website.,neutral
+There are two staff members at the counter.,neutral
+The menu includes rice and soup.,neutral
+The headphones come with a cable.,neutral
+The flight is listed at gate six.,neutral
+The checkout page has two fields.,neutral
+The cafe opens at eight in the morning.,neutral
+The update was released on Friday.,neutral
+The item weighs two kilograms.,neutral
+The package contains a charger.,neutral
+The receipt is in my email.,neutral
+The food menu changes every month.,neutral
+Customer service is available by phone.,neutral
+The store accepts card payments.,neutral
+The aircraft has twenty rows of seats.,neutral
+The meal includes a side dish.,neutral
+The flight was excellent and the crew was friendly.,positive
+,neutral
+unlabelled text,unknown

@@ -1,0 +1,12 @@
+test_cleaning (test_project.ProjectTests.test_cleaning) ... ok
+test_html_escape (test_project.ProjectTests.test_html_escape) ... ok
+test_invalid (test_project.ProjectTests.test_invalid) ... ok
+test_negation_preserved (test_project.ProjectTests.test_negation_preserved) ... ok
+test_prediction (test_project.ProjectTests.test_prediction) ... ok
+test_url_handle_removed (test_project.ProjectTests.test_url_handle_removed) ... ok
+test_wordnet (test_project.ProjectTests.test_wordnet) ... skipped 'WordNet not installed in test environment'
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.014s
+
+OK (skipped=1)

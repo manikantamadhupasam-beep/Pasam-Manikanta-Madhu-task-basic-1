@@ -1,0 +1,6 @@
+Dataset: synthetic demo
+Selected by training-only CV: Logistic Regression
+Test accuracy: 0.333; macro F1: 0.328
+Lowest F1 class: positive.
+Results are limited to this dataset; sarcasm, domain shifts and mixed sentiment can cause errors.
+Synthetic examples only; not real-world evidence. WordNet unavailable during demo if disabled.

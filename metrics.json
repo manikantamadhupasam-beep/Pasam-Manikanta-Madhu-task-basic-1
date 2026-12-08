@@ -1,0 +1,16 @@
+{
+  "dataset": "synthetic demo",
+  "wordnet_lemmatization": false,
+  "selected_model": "Logistic Regression",
+  "train_records": 57,
+  "test_records": 15,
+  "accuracy": 0.3333333333333333,
+  "macro_f1": 0.3277777777777778,
+  "weighted_f1": 0.3277777777777777,
+  "cv_macro_f1": 0.23661375661375664,
+  "raw": 75,
+  "invalid_or_missing": 2,
+  "conflicting_rows": 0,
+  "duplicate_rows": 1,
+  "cleaned": 72
+}
